@@ -1,16 +1,16 @@
 {
-  "observedAt": "2026/12/23 23:15",
+  "observedAt": "2026/12/24 04:57",
   "siteName": "",
   "termId": "1",
   "termName": "端末1",
   "avgWind": "0.0",
   "direction": "東",
   "gustWind": "0.0",
-  "temperature": "19.6",
-  "humidity": "45.0",
-  "wbgt": "15℃ / ほぼ安全",
+  "temperature": "18.9",
+  "humidity": "47.0",
+  "wbgt": "14℃ / ほぼ安全",
   "rain1h": "0.0",
   "rain24h": "0.3",
-  "rainSince": "0.3",
+  "rainSince": "0.0",
   "compass": "e"
 }
